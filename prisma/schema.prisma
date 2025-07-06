@@ -12,3 +12,40 @@ datasource db {
   provider = "postgresql"
   url      = env("DATABASE_URL")
 }
+
+model User {
+	id String @id @default(uuid())
+	name String
+	email String @unique
+	password String
+	role Role @default(VIEWER)
+	createdAt DateTime @default(now())
+	updatedAt DateTime @default(now())
+}
+model Brother {
+	id String @id @default(uuid())
+	name String
+	active Boolean @default(true)
+	parts Participant[]
+}
+model Part {
+	id String @id @default(uuid())
+	title String
+	description String?
+	startTime String
+	duration Int
+	participant Participant[]
+}
+model Participant {
+	id String @id @default(uuid())
+	role String
+	brother Brother @relation(fields: [brotherId], references: [id])
+	brotherId String
+	part Part @relation(fields: [partId], references: [id])
+	partId String
+}
+
+enum Role {
+	ADMIN
+	VIEWER
+}
