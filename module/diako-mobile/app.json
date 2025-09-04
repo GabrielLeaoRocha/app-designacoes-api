@@ -1,0 +1,9 @@
+{
+  "expo": {
+    "name": "Diako",
+    "slug": "diako-poc",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "diako"
+  }
+}

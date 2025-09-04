@@ -1,0 +1,26 @@
+nome_completo,apelido,is_admin;;;;Nome;Apelido
+Ana Souza,,false;;;;Ademar Soares;Ademar
+Carlos Pereira,Carlos,false;;;;Andre Bueno;Andre
+Marina Almeida,Marina,true;;;;Antonio Goncalves;Goncalves
+;;;;Antonio Oliveira;Oliveira
+Ademar Soares,Ademar;;;;Ariovaldo Araujo;Ari
+Andre Bueno,Andre;;;;Carlos Franco;Carlos
+Antonio Goncalves,Goncalves;;;;Davidson Silva;Davidson
+Antonio Oliveira,Oliveira;;;;Deoclecio Freire;Deoclécio
+Ariovaldo Araujo,Ari;;;;Deusdete Mendes;Deusdete
+Carlos Franco,Carlos;;;;Emanoel Tino;Tino
+Davidson Silva,Davidson;;;;Gabriel Leao;Gabs
+Deoclecio Freire,Deoclécio;;;;Izidorio Pereira;Izidorio
+Deusdete Mendes,Deusdete;;;;Kaique Luiz;Kaique
+Emanoel Tino,Tino;;;;Mario Ferreira;Mario
+Gabriel Leao,Gabs;;;;Matheus Figueiredo;Matheus
+Izidorio Pereira,Izidorio;;;;Moises Assis;Moises
+Kaique Luiz,Kaique;;;;Nelson Feitosa;Nelson
+Mario Ferreira,Mario;;;;Paulo Montanhini;Paulo
+Matheus Figueiredo,Matheus;;;;Theo Albanese;Theo
+Moises Assis,Moises;;;;Valdemar Bueno;Valdemar
+Nelson Feitosa,Nelson;;;;Vinicius Benevenuto;Vinicius
+Paulo Montanhini,Paulo;;;;;
+Theo Albanese,Theo;;;;;
+Valdemar Bueno,Valdemar;;;;;
+Vinicius Benevenuto,Vinicius;;;;;
